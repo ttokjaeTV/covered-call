@@ -4,6 +4,7 @@
 <meta charset="UTF-8">
 <script src="https://ttokjaetv.github.io/member-lock.js"></script>
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<script src="https://ttokjaetv.github.io/textsize-v1.js"></script>
 <link rel="icon" href="/favicon.ico">
 <title>커버드콜 계산기 · 똑재TV</title>
 <meta name="description" content="국내상장 커버드콜 ETF 61종의 실제 종가·분배금·과세표준액으로, 분배금으로 생활했을 때와 본주를 팔아 생활했을 때를 비교합니다. 분배금 재투자 백테스트와 세대별 현황판 포함.">
@@ -315,7 +316,7 @@
     .mode-tab { padding: 14px 16px; }
     .mode-tab .mt-title { font-size: 16px; }
     .grid-2, .grid-3 { grid-template-columns: 1fr !important; gap: 14px !important; }
-    .grid-4 { grid-template-columns: 1fr 1fr !important; gap: 10px !important; }
+    .grid-4 { grid-template-columns: repeat(auto-fit, minmax(max(130px, calc(50% - 5px)), 1fr)) !important; gap: 10px !important; }
     .sub-card { padding: 16px; }
     .input-wrap input { padding-right: 112px; }
     .input-currency { max-width: 96px; font-size: 12px; }

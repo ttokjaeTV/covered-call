@@ -299,7 +299,7 @@
     .mode-tab { padding: 14px 16px; }
     .mode-tab .mt-title { font-size: 16px; }
     .grid-2, .grid-3 { grid-template-columns: 1fr !important; gap: 14px !important; }
-    .grid-4 { grid-template-columns: 1fr 1fr !important; gap: 10px !important; }
+    .grid-4 { grid-template-columns: repeat(auto-fit, minmax(max(130px, calc(50% - 5px)), 1fr)) !important; gap: 10px !important; }
     .sub-card { padding: 16px; }
     .input-wrap input { padding-right: 112px; }
     .input-currency { max-width: 96px; font-size: 12px; }
